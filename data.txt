@@ -7,7 +7,7 @@ Ricks, 4:00 PM, , , 70, 125
 Hinkley, 4:00 PM, 11/20/2026, Friday, 39, 292
 Hinkley, 4:00 PM, , , 137, 292
 Ricks, 4:00 PM, 11/23/2026, Monday, 80, 125
-Hinkley, 4:00 pm, 11/23/2026, Monday, 152, 292
+Hinkley, 4:00 PM, 11/23/2026, Monday, 152, 292
 Ricks, 4:00 PM, 11/24/2026, Tuesday, 64, 125
 Hinkley, 4:00 PM, 11/24/2026, Tuesday, 90, 292
 Ricks, 4:00 PM, 11/25/2026, Wednesday, 48, 125
@@ -19,7 +19,7 @@ Hinkley, 4:00 PM, 11/30/2026, Monday, 123, 292
 Hinkley, 9:00 AM, 12/1/2026, Tuesday, 97, 292
 Hinkley, 1:00 PM, 12/1/2026, Tuesday, 138, 292
 Ricks, 4:00 PM, 12/1/2026, Tuesday, 89, 125
-Ricks, 9:00 PM, 12/1/2026, Tuesday, 115, 125
+Ricks, 9:00 AM, 12/1/2026, Tuesday, 115, 125
 Ricks, 1:00 PM, 12/1/2026, Tuesday, 116, 125
 Hinkley, 4:00 PM, 12/1/2026, Tuesday, 114, 292
 Ricks, 4:00 PM, 12/2/2026, Wednesday, 73, 125
